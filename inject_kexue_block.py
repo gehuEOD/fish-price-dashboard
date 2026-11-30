@@ -79,7 +79,7 @@ def build_block(rows: list) -> str:
     med_gui = st.median([r["price"] for r in gui]) if gui else None
     med_lu = st.median([r["price"] for r in lu]) if lu else None
 
-    note = date + " · 元/千克 · 已按原文数字录入"
+    note = date + " · 元/千克 · 原文报价图片逐张核校"
     csub = (
         "来源：微信公众号「科学养鱼」《" + date + "批发价格》，单位<b>元/千克</b>；"
         "报价日期 <b>" + date + "</b>。本次含 <b>鳜鱼（桂花鱼）" + str(len(gui)) + " 条 / 加州鲈鱼 "

@@ -384,6 +384,13 @@ def build_weekly(cards_list, old):
             # 「全国 · 塘口均价」不是「按产区 × 规格」的收鱼建议，跳过
             if "全国" in tds[1] or "均价" in tds[1]:
                 continue
+            # cards() 按 <div class="card"> 粗切，部分历史卡缺少开标签会让 seg
+            # 连扫到相邻卡：相邻卡的「上周 / 本周」表会把数字塞进 tds[1]、
+            # 把规格塞进 tds[2]。这类错位行不是产区×规格报价，直接跳过。
+            if re.fullmatch(r"\d+(?:\.\d+)?", tds[1].strip()):
+                continue
+            if re.search(r"\d+(?:\.\d+)?\s*斤", tds[2]):
+                continue
             loc = tds[1].split("·")
             note = tds[3]
             trend = ("down" if any(x in note for x in ("跌", "降", "-"))

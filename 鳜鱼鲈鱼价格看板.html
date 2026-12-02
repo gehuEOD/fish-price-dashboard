@@ -260,9 +260,9 @@ function wgs84togcj02(lng, lat){
     </div>
 
     <!-- UPDATED_AT_START -->
-    <div id="updatedAtBar" data-updated-at="2026-12-01T17:51:37+08:00" style="margin-top:12px;padding:9px 14px;border-radius:12px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.34);backdrop-filter:blur(4px);font-size:13px;color:#fff;display:flex;align-items:center;gap:8px;flex-wrap:wrap;box-shadow:0 2px 10px -4px rgba(0,0,0,.35)">
+    <div id="updatedAtBar" data-updated-at="2026-12-02T10:54:50+08:00" style="margin-top:12px;padding:9px 14px;border-radius:12px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.34);backdrop-filter:blur(4px);font-size:13px;color:#fff;display:flex;align-items:center;gap:8px;flex-wrap:wrap;box-shadow:0 2px 10px -4px rgba(0,0,0,.35)">
       <span style="font-size:15px">🕒</span>
-      <b id="updatedAtAbs" style="font-size:13.5px;letter-spacing:.3px">看板更新：2026年12月1日 17:51</b>
+      <b id="updatedAtAbs" style="font-size:13.5px;letter-spacing:.3px">看板更新：2026年12月2日 10:54</b>
       <span id="updatedAtRel" style="color:#e0f2fe">（刚刚更新）</span>
       <span style="opacity:.72;font-size:12px">· 气象每日 09:00 自动刷新；价格/社媒数据不定期更新，以本行时间为准</span>
     </div>
@@ -279,7 +279,7 @@ function wgs84togcj02(lng, lat){
       if(abs){
         try{
           var absTxt = new Date(iso).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
-          abs.textContent = '看板更新：2026年12月1日 17:51< 0.05){ txt = '（刚刚更新）'; }
+          abs.textContent = '看板更新：2026年12月2日 10:54< 0.05){ txt = '（刚刚更新）'; }
       else if(diffH < 1){ txt = '（' + Math.max(1, Math.round(diffH * 60)) + ' 分钟前）'; }
       else if(diffH < 24){ txt = '（' + Math.round(diffH) + ' 小时前）'; }
       else { txt = '（' + Math.floor(diffH / 24) + ' 天前）'; color = '#fde68a'; }
@@ -5082,6 +5082,9 @@ function wgs84togcj02(lng, lat){
   
 
 
+  
+
+
   <!-- WEATHER_LIVE_START -->
   <!-- 八、江苏环荟·宜兴官林镇数字低碳生态养殖项目 · 位置 + 实时气象 -->
   <section data-page-node-id="farm-loc-weather">
@@ -5193,28 +5196,28 @@ function wgs84togcj02(lng, lat){
 
     <!-- B. 实时气象 -->
     <div class="card weather-card">
-      <h3>🌡️ 实时气象（2026-12-01T15:45 · Asia/Shanghai）</h3>
-      <div class="csub">天气：<b>☀️ 晴</b>　|　数据源：Open-Meteo（WMO 标准 · 15min 更新 · 免费公开）</div>
+      <h3>🌡️ 实时气象（2026-12-02T10:45 · Asia/Shanghai）</h3>
+      <div class="csub">天气：<b>🌤️ 局部多云</b>　|　数据源：Open-Meteo（WMO 标准 · 15min 更新 · 免费公开）</div>
       <div class="mets-grid">
 <div class="met">
           <div class="met-icon">🌡️</div>
           <div class="met-label">气温</div>
-          <div class="met-val">20.1 °C</div>
+          <div class="met-val">19.6 °C</div>
         </div>
 <div class="met">
           <div class="met-icon">💨</div>
           <div class="met-label">风速</div>
-          <div class="met-val">9.7 km/h</div>
+          <div class="met-val">2.2 km/h</div>
         </div>
 <div class="met">
           <div class="met-icon">🧭</div>
           <div class="met-label">风向</div>
-          <div class="met-val">东南东 <span class='deg'>(117°)</span></div>
+          <div class="met-val">南西南 <span class='deg'>(194°)</span></div>
         </div>
 <div class="met">
           <div class="met-icon">☀️</div>
           <div class="met-label">太阳辐射</div>
-          <div class="met-val">205.0 W/m²</div>
+          <div class="met-val">508.0 W/m²</div>
         </div>
 <div class="met">
           <div class="met-icon">🌧️</div>
@@ -5224,17 +5227,17 @@ function wgs84togcj02(lng, lat){
 <div class="met">
           <div class="met-icon">💧</div>
           <div class="met-label">相对湿度</div>
-          <div class="met-val">56 %</div>
+          <div class="met-val">62 %</div>
         </div>
 <div class="met">
           <div class="met-icon">🔵</div>
           <div class="met-label">气压</div>
-          <div class="met-val">1,022.3 hPa</div>
+          <div class="met-val">1,021.2 hPa</div>
         </div>
 <div class="met">
           <div class="met-icon">☁️</div>
           <div class="met-label">天气</div>
-          <div class="met-val">晴</div>
+          <div class="met-val">局部多云</div>
         </div>
       </div>
       <div class="alerts-row">
@@ -5252,88 +5255,88 @@ function wgs84togcj02(lng, lat){
         </tr></thead>
         <tbody>
 <tr>
-          <td>2026-12-01</td>
-          <td>☀️ 晴</td>
-          <td><b>21.6</b>°C</td>
-          <td>8.3°C</td>
-          <td>0.0</td>
-          <td>0%</td>
-          <td>11.4</td>
-          <td>东南东 <span class="deg">(115°)</span></td>
-          <td>12.9</td>
-          <td>—</td>
-        </tr>
-<tr>
           <td>2026-12-02</td>
-          <td>☁️ 阴</td>
-          <td><b>20.9</b>°C</td>
-          <td>12.1°C</td>
-          <td>0.0</td>
-          <td>4%</td>
-          <td>11.7</td>
-          <td>南东南 <span class="deg">(158°)</span></td>
-          <td>6.8</td>
+          <td>🌦️ 毛毛雨(弱)</td>
+          <td><b>23.3</b>°C</td>
+          <td>10.5°C</td>
+          <td>0.1</td>
+          <td>21%</td>
+          <td>11.2</td>
+          <td>东南东 <span class="deg">(122°)</span></td>
+          <td>11.4</td>
           <td>—</td>
         </tr>
 <tr>
           <td>2026-12-03</td>
           <td>☁️ 阴</td>
-          <td><b>21.0</b>°C</td>
-          <td>13.4°C</td>
+          <td><b>20.0</b>°C</td>
+          <td>13.6°C</td>
           <td>0.0</td>
-          <td>4%</td>
-          <td>20.5</td>
-          <td>北 <span class="deg">(3°)</span></td>
-          <td>10.8</td>
+          <td>6%</td>
+          <td>18.6</td>
+          <td>北 <span class="deg">(357°)</span></td>
+          <td>9.5</td>
           <td>—</td>
         </tr>
 <tr>
           <td>2026-12-04</td>
-          <td>🌦️ 毛毛雨(弱)</td>
-          <td><b>20.1</b>°C</td>
-          <td>13.0°C</td>
-          <td>0.1</td>
-          <td>20%</td>
-          <td>22.3</td>
-          <td>东南东 <span class="deg">(121°)</span></td>
-          <td>8.0</td>
+          <td>🌦️ 毛毛雨(中)</td>
+          <td><b>20.8</b>°C</td>
+          <td>12.8°C</td>
+          <td>0.9</td>
+          <td>39%</td>
+          <td>23.1</td>
+          <td>东南东 <span class="deg">(123°)</span></td>
+          <td>11.4</td>
           <td>—</td>
         </tr>
 <tr>
           <td>2026-12-05</td>
-          <td>⛅ 多云</td>
-          <td><b>27.5</b>°C</td>
-          <td>15.9°C</td>
-          <td>0.0</td>
-          <td>10%</td>
-          <td>19.5</td>
-          <td>南东南 <span class="deg">(154°)</span></td>
-          <td>10.7</td>
+          <td>🌦️ 毛毛雨(中)</td>
+          <td><b>27.2</b>°C</td>
+          <td>16.2°C</td>
+          <td>1.2</td>
+          <td>35%</td>
+          <td>20.5</td>
+          <td>南东南 <span class="deg">(152°)</span></td>
+          <td>10.5</td>
           <td>—</td>
         </tr>
 <tr>
           <td>2026-12-06</td>
-          <td>🌦️ 毛毛雨(中)</td>
-          <td><b>25.7</b>°C</td>
-          <td>15.3°C</td>
-          <td>4.2</td>
-          <td>75%</td>
-          <td>17.5</td>
-          <td>西北 <span class="deg">(308°)</span></td>
-          <td>10.4</td>
+          <td>🌦️ 毛毛雨(弱)</td>
+          <td><b>23.3</b>°C</td>
+          <td>16.6°C</td>
+          <td>0.6</td>
+          <td>57%</td>
+          <td>17.1</td>
+          <td>北西北 <span class="deg">(348°)</span></td>
+          <td>8.5</td>
           <td>—</td>
         </tr>
 <tr class="row-warn">
           <td>2026-12-07</td>
-          <td>⛈️ 雷暴</td>
-          <td><b>17.8</b>°C</td>
-          <td>9.3°C</td>
-          <td>19.5</td>
-          <td>88%</td>
-          <td>17.3</td>
-          <td>北 <span class="deg">(10°)</span></td>
-          <td>2.3</td>
+          <td>⛈️ 雷暴+冰雹</td>
+          <td><b>17.3</b>°C</td>
+          <td>12.2°C</td>
+          <td>18.9</td>
+          <td>80%</td>
+          <td>15.3</td>
+          <td>北 <span class="deg">(0°)</span></td>
+          <td>4.4</td>
           <td>⛈️</td>
+        </tr>
+<tr>
+          <td>2026-12-08</td>
+          <td>🌦️ 毛毛雨(弱)</td>
+          <td><b>13.6</b>°C</td>
+          <td>10.0°C</td>
+          <td>1.8</td>
+          <td>78%</td>
+          <td>16.8</td>
+          <td>东北 <span class="deg">(36°)</span></td>
+          <td>2.5</td>
+          <td>—</td>
         </tr>
         </tbody>
       </table>
@@ -5350,36 +5353,36 @@ function wgs84togcj02(lng, lat){
         </tr></thead>
         <tbody>
 <tr class="row-warn">
-          <td>2026-12-01</td>
-          <td>多云 / 阴</td>
-          <td>10.0 ~ <b>19.0</b>°C</td>
-          <td>东风 1-3 级</td>
-          <td>8.3 ~ <b>21.6</b>°C</td>
-          <td>⚠️ 偏差 -2.6°C</td>
-        </tr>
-<tr>
           <td>2026-12-02</td>
-          <td>晴 / 多云</td>
+          <td>阴 / 多云</td>
           <td>12.0 ~ <b>21.0</b>°C</td>
           <td>南风 1-3 级</td>
-          <td>12.1 ~ <b>20.9</b>°C</td>
-          <td>✅ 一致 (Δ+0.1°C)</td>
+          <td>10.5 ~ <b>23.3</b>°C</td>
+          <td>⚠️ 偏差 -2.3°C</td>
         </tr>
 <tr>
           <td>2026-12-03</td>
-          <td>多云 / 阴</td>
-          <td>12.0 ~ <b>21.0</b>°C</td>
-          <td>东北风 1-3 级</td>
-          <td>13.4 ~ <b>21.0</b>°C</td>
+          <td>晴 / 多云</td>
+          <td>11.0 ~ <b>20.0</b>°C</td>
+          <td>西北风 1-3 级</td>
+          <td>13.6 ~ <b>20.0</b>°C</td>
           <td>✅ 一致 (Δ+0.0°C)</td>
         </tr>
 <tr>
           <td>2026-12-04</td>
-          <td>多云 / 多云</td>
-          <td>14.0 ~ <b>19.0</b>°C</td>
+          <td>小雨 / 小雨</td>
+          <td>13.0 ~ <b>20.0</b>°C</td>
           <td>东南风 1-3 级</td>
-          <td>13.0 ~ <b>20.1</b>°C</td>
-          <td>✅ 一致 (Δ-1.1°C)</td>
+          <td>12.8 ~ <b>20.8</b>°C</td>
+          <td>✅ 一致 (Δ-0.8°C)</td>
+        </tr>
+<tr class="row-warn">
+          <td>2026-12-05</td>
+          <td>小雨 / 小雨</td>
+          <td>16.0 ~ <b>23.0</b>°C</td>
+          <td>东南风 1-3 级</td>
+          <td>16.2 ~ <b>27.2</b>°C</td>
+          <td>⚠️ 偏差 -4.2°C</td>
         </tr>
         </tbody>
       </table>
@@ -5399,7 +5402,7 @@ function wgs84togcj02(lng, lat){
     </div>
 
     <div class="csub" style="margin-top:10px">
-      ⏱️ 本次抓取时间：<code>2026-12-01 15:58:29</code>　|　数据许可：Open-Meteo CC BY 4.0; data from national weather services
+      ⏱️ 本次抓取时间：<code>2026-12-02 10:54:46</code>　|　数据许可：Open-Meteo CC BY 4.0; data from national weather services
     </div>
   </section>
   <!-- WEATHER_LIVE_END -->

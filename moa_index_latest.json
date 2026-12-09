@@ -1,45 +1,45 @@
 {
-  "title": "12月8日：“农产品批发价格200指数”比昨天上升0.33个点",
-  "url": "https://www.agri.cn/zx/zxfb/202612/t20261208_8889250.htm",
-  "date": "2026-12-08",
+  "title": "12月9日：“农产品批发价格200指数”比昨天上升0.26个点",
+  "url": "https://www.agri.cn/zx/zxfb/202612/t20261209_8889512.htm",
+  "date": "2026-12-09",
   "year": 2026,
-  "fetched_at": "2026-12-08T12:17:00+00:00",
+  "fetched_at": "2026-12-09T13:27:06+00:00",
   "index200": {
-    "value": 114.19,
+    "value": 114.45,
     "base": "昨天",
     "dir": "上升",
-    "delta": 0.33
+    "delta": 0.26
   },
   "cailanzi": {
-    "value": 114.29,
+    "value": 114.58,
     "base": "昨天",
     "dir": "上升",
-    "delta": 0.39
+    "delta": 0.29
   },
   "fish": {
     "鲫鱼": {
-      "value": 18.52,
-      "base": "昨天",
-      "dir": "下降",
-      "delta": 0.7
-    },
-    "鲤鱼": {
-      "value": 13.45,
+      "value": 19.04,
       "base": "昨天",
       "dir": "上升",
+      "delta": 2.8
+    },
+    "鲤鱼": {
+      "value": 13.42,
+      "base": "昨天",
+      "dir": "下降",
       "delta": 0.2
     },
     "白鲢鱼": {
-      "value": 10.25,
+      "value": 10.3,
       "base": "昨天",
       "dir": "上升",
-      "delta": 1.4
+      "delta": 0.5
     },
     "大带鱼": {
-      "value": 43.62,
+      "value": 44.06,
       "base": "昨天",
       "dir": "上升",
-      "delta": 0.7
+      "delta": 1.0
     }
   },
   "water_index": {

@@ -123,17 +123,6 @@
       "status": "active"
     },
     {
-      "key": "moa",
-      "name": "农业农村部接口爬虫",
-      "auto": true,
-      "date": "2026-12-11",
-      "badge": "🟢",
-      "label": "自动正常",
-      "age": 1,
-      "note": "ncpscxx.moa.gov.cn 批发价接口(AES解密)",
-      "status": "active"
-    },
-    {
       "key": "public",
       "name": "公开价源爬虫(北京新发地)",
       "auto": true,
@@ -241,6 +230,17 @@
       "label": "正常",
       "age": 1,
       "note": "水产前沿「加州鲈周报」系列（杰大饲料特约，第41/45期…），与同号《特水鱼周报》(qianyan) 为不同内容系列、分源登记。7 大主产区塘头价三日期对照表；规格行常无报价（如实留空）。第41期(10-21)历史卡挂 qianyan 未分源，本 key 自第45期(11-18) 起",
+      "status": "active"
+    },
+    {
+      "key": "moa",
+      "name": "农业农村部接口爬虫",
+      "auto": true,
+      "date": "2026-12-12",
+      "badge": "🟢",
+      "label": "自动正常",
+      "age": 0,
+      "note": "ncpscxx.moa.gov.cn 批发价接口(AES解密)",
       "status": "active"
     },
     {

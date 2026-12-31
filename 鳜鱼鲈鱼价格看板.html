@@ -260,9 +260,9 @@ function wgs84togcj02(lng, lat){
     </div>
 
     <!-- UPDATED_AT_START -->
-    <div id="updatedAtBar" data-updated-at="2026-12-29T09:06:44+08:00" style="margin-top:12px;padding:9px 14px;border-radius:12px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.34);backdrop-filter:blur(4px);font-size:13px;color:#fff;display:flex;align-items:center;gap:8px;flex-wrap:wrap;box-shadow:0 2px 10px -4px rgba(0,0,0,.35)">
+    <div id="updatedAtBar" data-updated-at="2026-12-31T10:07:09+08:00" style="margin-top:12px;padding:9px 14px;border-radius:12px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.34);backdrop-filter:blur(4px);font-size:13px;color:#fff;display:flex;align-items:center;gap:8px;flex-wrap:wrap;box-shadow:0 2px 10px -4px rgba(0,0,0,.35)">
       <span style="font-size:15px">🕒</span>
-      <b id="updatedAtAbs" style="font-size:13.5px;letter-spacing:.3px">看板更新：2026年12月29日 09:06</b>
+      <b id="updatedAtAbs" style="font-size:13.5px;letter-spacing:.3px">看板更新：2026年12月31日 10:07</b>
       <span id="updatedAtRel" style="color:#e0f2fe">（刚刚更新）</span>
       <span style="opacity:.72;font-size:12px">· 气象每日 09:00 自动刷新；价格/社媒数据不定期更新，以本行时间为准</span>
     </div>
@@ -279,7 +279,7 @@ function wgs84togcj02(lng, lat){
       if(abs){
         try{
           var absTxt = new Date(iso).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
-          abs.textContent = '看板更新：2026年12月29日 09:06< 0.05){ txt = '（刚刚更新）'; }
+          abs.textContent = '看板更新：2026年12月31日 10:07< 0.05){ txt = '（刚刚更新）'; }
       else if(diffH < 1){ txt = '（' + Math.max(1, Math.round(diffH * 60)) + ' 分钟前）'; }
       else if(diffH < 24){ txt = '（' + Math.round(diffH) + ' 小时前）'; }
       else { txt = '（' + Math.floor(diffH / 24) + ' 天前）'; color = '#fde68a'; }
@@ -5441,6 +5441,9 @@ function wgs84togcj02(lng, lat){
   
 
 
+  
+
+
   <!-- WEATHER_LIVE_START -->
   <!-- 八、江苏环荟·宜兴官林镇数字低碳生态养殖项目 · 位置 + 实时气象 -->
   <section data-page-node-id="farm-loc-weather">
@@ -5552,28 +5555,28 @@ function wgs84togcj02(lng, lat){
 
     <!-- B. 实时气象 -->
     <div class="card weather-card">
-      <h3>🌡️ 实时气象（2026-12-29T09:00 · Asia/Shanghai）</h3>
+      <h3>🌡️ 实时气象（2026-12-31T10:00 · Asia/Shanghai）</h3>
       <div class="csub">天气：<b>⛅ 多云</b>　|　数据源：Open-Meteo（WMO 标准 · 15min 更新 · 免费公开）</div>
       <div class="mets-grid">
 <div class="met">
           <div class="met-icon">🌡️</div>
           <div class="met-label">气温</div>
-          <div class="met-val">4.0 °C</div>
+          <div class="met-val">8.2 °C</div>
         </div>
 <div class="met">
           <div class="met-icon">💨</div>
           <div class="met-label">风速</div>
-          <div class="met-val">6.5 km/h</div>
+          <div class="met-val">16.7 km/h</div>
         </div>
 <div class="met">
           <div class="met-icon">🧭</div>
           <div class="met-label">风向</div>
-          <div class="met-val">东北东 <span class='deg'>(71°)</span></div>
+          <div class="met-val">西北西 <span class='deg'>(294°)</span></div>
         </div>
 <div class="met">
           <div class="met-icon">☀️</div>
           <div class="met-label">太阳辐射</div>
-          <div class="met-val">199.0 W/m²</div>
+          <div class="met-val">168.0 W/m²</div>
         </div>
 <div class="met">
           <div class="met-icon">🌧️</div>
@@ -5583,12 +5586,12 @@ function wgs84togcj02(lng, lat){
 <div class="met">
           <div class="met-icon">💧</div>
           <div class="met-label">相对湿度</div>
-          <div class="met-val">76 %</div>
+          <div class="met-val">72 %</div>
         </div>
 <div class="met">
           <div class="met-icon">🔵</div>
           <div class="met-label">气压</div>
-          <div class="met-val">1,029.2 hPa</div>
+          <div class="met-val">1,019.9 hPa</div>
         </div>
 <div class="met">
           <div class="met-icon">☁️</div>
@@ -5611,87 +5614,87 @@ function wgs84togcj02(lng, lat){
         </tr></thead>
         <tbody>
 <tr>
-          <td>2026-12-29</td>
-          <td>☁️ 阴</td>
-          <td><b>11.3</b>°C</td>
-          <td>0.9°C</td>
-          <td>0.0</td>
-          <td>0%</td>
-          <td>17.7</td>
-          <td>东 <span class="deg">(88°)</span></td>
-          <td>11.7</td>
-          <td>❄️</td>
-        </tr>
-<tr>
-          <td>2026-12-30</td>
-          <td>☁️ 阴</td>
-          <td><b>12.7</b>°C</td>
-          <td>2.8°C</td>
-          <td>0.0</td>
-          <td>0%</td>
-          <td>18.3</td>
-          <td>东南东 <span class="deg">(116°)</span></td>
-          <td>9.2</td>
-          <td>❄️</td>
-        </tr>
-<tr>
           <td>2026-12-31</td>
           <td>☁️ 阴</td>
-          <td><b>12.3</b>°C</td>
-          <td>2.0°C</td>
+          <td><b>10.9</b>°C</td>
+          <td>1.6°C</td>
           <td>0.0</td>
-          <td>4%</td>
-          <td>25.0</td>
-          <td>北西北 <span class="deg">(330°)</span></td>
-          <td>5.3</td>
+          <td>2%</td>
+          <td>24.7</td>
+          <td>西北 <span class="deg">(318°)</span></td>
+          <td>6.4</td>
           <td>❄️</td>
         </tr>
 <tr>
           <td>2027-01-01</td>
           <td>☁️ 阴</td>
-          <td><b>1.9</b>°C</td>
-          <td>-2.7°C</td>
+          <td><b>1.6</b>°C</td>
+          <td>-3.5°C</td>
           <td>0.0</td>
           <td>0%</td>
-          <td>19.8</td>
-          <td>北西北 <span class="deg">(336°)</span></td>
-          <td>12.7</td>
+          <td>20.9</td>
+          <td>西北 <span class="deg">(324°)</span></td>
+          <td>12.6</td>
           <td>❄️</td>
         </tr>
 <tr>
           <td>2027-01-02</td>
           <td>☁️ 阴</td>
-          <td><b>3.5</b>°C</td>
-          <td>-3.1°C</td>
+          <td><b>6.6</b>°C</td>
+          <td>-3.0°C</td>
           <td>0.0</td>
           <td>0%</td>
-          <td>14.3</td>
-          <td>西 <span class="deg">(262°)</span></td>
-          <td>8.5</td>
+          <td>13.2</td>
+          <td>西 <span class="deg">(267°)</span></td>
+          <td>12.4</td>
           <td>❄️</td>
         </tr>
 <tr>
           <td>2027-01-03</td>
           <td>☁️ 阴</td>
-          <td><b>7.8</b>°C</td>
-          <td>-2.5°C</td>
+          <td><b>8.6</b>°C</td>
+          <td>-2.4°C</td>
           <td>0.0</td>
           <td>0%</td>
-          <td>15.7</td>
-          <td>西南西 <span class="deg">(248°)</span></td>
-          <td>10.0</td>
+          <td>15.0</td>
+          <td>西南西 <span class="deg">(250°)</span></td>
+          <td>10.1</td>
           <td>❄️</td>
         </tr>
 <tr>
           <td>2027-01-04</td>
           <td>☁️ 阴</td>
-          <td><b>10.5</b>°C</td>
-          <td>-0.3°C</td>
+          <td><b>11.2</b>°C</td>
+          <td>-0.5°C</td>
           <td>0.0</td>
           <td>2%</td>
-          <td>17.0</td>
-          <td>西 <span class="deg">(265°)</span></td>
+          <td>7.2</td>
+          <td>西南 <span class="deg">(231°)</span></td>
+          <td>10.5</td>
+          <td>❄️</td>
+        </tr>
+<tr>
+          <td>2027-01-05</td>
+          <td>☁️ 阴</td>
+          <td><b>9.7</b>°C</td>
+          <td>0.1°C</td>
+          <td>0.0</td>
+          <td>4%</td>
+          <td>10.9</td>
+          <td>西北 <span class="deg">(319°)</span></td>
           <td>12.2</td>
+          <td>❄️</td>
+        </tr>
+<tr>
+          <td>2027-01-06</td>
+          <td>⛅ 多云</td>
+          <td><b>5.3</b>°C</td>
+          <td>-3.4°C</td>
+          <td>0.0</td>
+          <td>3%</td>
+          <td>16.9</td>
+          <td>北西北 <span class="deg">(331°)</span></td>
+          <td>12.8</td>
           <td>❄️</td>
         </tr>
         </tbody>
@@ -5708,37 +5711,37 @@ function wgs84togcj02(lng, lat){
           <th>Open-Meteo 气温</th><th>校验结果</th>
         </tr></thead>
         <tbody>
-<tr class="row-warn">
-          <td>2026-12-29</td>
-          <td>多云 / 多云</td>
-          <td>0.0 ~ <b>9.0</b>°C</td>
-          <td>东风 1-3 级</td>
-          <td>0.9 ~ <b>11.3</b>°C</td>
-          <td>⚠️ 偏差 -2.3°C</td>
-        </tr>
-<tr>
-          <td>2026-12-30</td>
-          <td>晴 / 阴</td>
-          <td>6.0 ~ <b>11.0</b>°C</td>
-          <td>东南风 1-3 级</td>
-          <td>2.8 ~ <b>12.7</b>°C</td>
-          <td>✅ 一致 (Δ-1.7°C)</td>
-        </tr>
 <tr>
           <td>2026-12-31</td>
-          <td>阴 / 晴</td>
-          <td>-2.0 ~ <b>11.0</b>°C</td>
-          <td>北风 1-3 级</td>
-          <td>2.0 ~ <b>12.3</b>°C</td>
-          <td>✅ 一致 (Δ-1.3°C)</td>
+          <td>多云 / 多云</td>
+          <td>-2.0 ~ <b>10.0</b>°C</td>
+          <td>西北风 1-3 级</td>
+          <td>1.6 ~ <b>10.9</b>°C</td>
+          <td>✅ 一致 (Δ-0.9°C)</td>
         </tr>
 <tr>
           <td>2027-01-01</td>
-          <td>阴 / 多云</td>
-          <td>-1.0 ~ <b>1.0</b>°C</td>
+          <td>多云 / 多云</td>
+          <td>-2.0 ~ <b>0.0</b>°C</td>
           <td>西北风 1-3 级</td>
-          <td>-2.7 ~ <b>1.9</b>°C</td>
-          <td>✅ 一致 (Δ-0.9°C)</td>
+          <td>-3.5 ~ <b>1.6</b>°C</td>
+          <td>✅ 一致 (Δ-1.6°C)</td>
+        </tr>
+<tr>
+          <td>2027-01-02</td>
+          <td>多云 / 多云</td>
+          <td>-1.0 ~ <b>5.0</b>°C</td>
+          <td>西风 1-3 级</td>
+          <td>-3.0 ~ <b>6.6</b>°C</td>
+          <td>✅ 一致 (Δ-1.6°C)</td>
+        </tr>
+<tr>
+          <td>2027-01-03</td>
+          <td>多云 / 阴</td>
+          <td>1.0 ~ <b>7.0</b>°C</td>
+          <td>西风 1-3 级</td>
+          <td>-2.4 ~ <b>8.6</b>°C</td>
+          <td>✅ 一致 (Δ-1.6°C)</td>
         </tr>
         </tbody>
       </table>
@@ -5758,7 +5761,7 @@ function wgs84togcj02(lng, lat){
     </div>
 
     <div class="csub" style="margin-top:10px">
-      ⏱️ 本次抓取时间：<code>2026-12-29 09:06:41</code>　|　数据许可：Open-Meteo CC BY 4.0; data from national weather services
+      ⏱️ 本次抓取时间：<code>2026-12-31 10:07:05</code>　|　数据许可：Open-Meteo CC BY 4.0; data from national weather services
     </div>
   </section>
   <!-- WEATHER_LIVE_END -->
